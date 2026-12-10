@@ -1,14 +1,32 @@
-# NeuDecide
+<p align="center">
+  <img src="assets/neuphonic_logo.png" alt="Neuphonic logo" width="120">
+</p>
 
-**A tiny voice-action model. Audio and a list of tools in, a tool call out. No transcript in between.**
+<h1 align="center">NeuDecide</h1>
 
-[Hugging Face](https://huggingface.co/neuphonic/neudecide) · [PyPI](https://pypi.org/project/neudecide/) · [arxiv (coming soon)]()
+<h3 align="center">A tiny voice-action model. Audio and a list of tools in, a tool call out. No transcript in between.</h3>
+
+<p align="center">
+  <a href="https://pypi.org/project/neudecide/"><img src="https://img.shields.io/pypi/v/neudecide?color=blue" alt="PyPI version"></a>
+  <a href="https://pypi.org/project/neudecide/"><img src="https://img.shields.io/badge/python-3.10%20%E2%80%93%203.13-blue" alt="Python 3.10 – 3.13"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-green" alt="License: Apache 2.0"></a>
+  <a href="https://huggingface.co/neuphonic/neudecide"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-model-yellow" alt="Hugging Face model"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/neuphonic/neudecide"><img src="https://img.shields.io/github/stars/neuphonic/neudecide?style=social" alt="GitHub stars"></a>
+  <img src="https://img.shields.io/badge/model%20size-43%20MB-informational" alt="Model size: 43 MB">
+  <img src="https://img.shields.io/badge/runs%20on-CPU%20%C2%B7%20offline-informational" alt="Runs on CPU, offline">
+  <img src="https://img.shields.io/badge/arXiv-coming%20soon-lightgrey" alt="arXiv: coming soon">
+</p>
 
 NeuDecide converts speech directly into function calls. It's 43 MB, can run on a single thread via ONNX Runtime, and needs no GPU or internet connection once downloaded. Tools are passed in as JSON schemas at inference time, so you change what the model can do by changing the JSON, not by retraining.
 
 ```
 "clean the bathroom"  +  [cleanRoom, goToBase, getBattery]   →   [{"name": "cleanRoom", "arguments": {"room": "bathroom"}}]
 ```
+
+⭐ *Help us reach more developers and grow the NeuDecide community. Star this repo!*
 
 ## Installation
 
