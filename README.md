@@ -26,7 +26,7 @@ NeuDecide converts speech directly into function calls. It's 43 MB, can run on a
 "clean the bathroom"  +  [cleanRoom, goToBase, getBattery]   →   [{"name": "cleanRoom", "arguments": {"room": "bathroom"}}]
 ```
 
-> ⭐ **If NeuDecide is useful to you, [star the repo](https://github.com/neuphonic/neudecide).** It helps more developers find it.
+⭐ *Help us reach more developers and grow the NeuDecide community. Star this repo!*
 
 ## Installation
 
